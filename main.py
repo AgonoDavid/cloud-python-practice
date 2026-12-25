@@ -50,7 +50,7 @@ try:
             report['running'] += 1
         elif server['status'] == "stopped":
             report['stopped'] += 1
-        elif server['cpu'] >= 80:
+        if server['cpu'] >= 80:
             report['server_with_cpu_above_80'] += 1
 
     with open("report.json", "w") as file:

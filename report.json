@@ -1,4 +1,6 @@
 {
-  "total": 3,
-  "running": 2
+  "total": 8,
+  "running": 6,
+  "stopped": 2,
+  "server_with_cpu_above_80": 2
 }
