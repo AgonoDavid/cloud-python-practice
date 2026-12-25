@@ -1,4 +1,66 @@
 [
-    {"name": "web-01"},
-    {"name": "db-01"}
+    {
+        "name": "web-server-01",
+        "status": "running",
+        "cpu": 45,
+        "memory": 68,
+        "region": "London",
+        "environment": "production"
+    },
+    {
+        "name": "web-server-02",
+        "status": "running",
+        "cpu": 82,
+        "memory": 74,
+        "region": "London",
+        "environment": "production"
+    },
+    {
+        "name": "db-server-01",
+        "status": "running",
+        "cpu": 91,
+        "memory": 88,
+        "region": "Frankfurt",
+        "environment": "production"
+    },
+    {
+        "name": "db-server-02",
+        "status": "stopped",
+        "cpu": 0,
+        "memory": 0,
+        "region": "Frankfurt",
+        "environment": "production"
+    },
+    {
+        "name": "test-server-01",
+        "status": "running",
+        "cpu": 23,
+        "memory": 40,
+        "region": "London",
+        "environment": "testing"
+    },
+    {
+        "name": "backup-server-01",
+        "status": "stopped",
+        "cpu": 0,
+        "memory": 0,
+        "region": "Manchester",
+        "environment": "backup"
+    },
+    {
+        "name": "web-server-03",
+        "status": "running",
+        "cpu": 76,
+        "memory": 81,
+        "region": "Manchester",
+        "environment": "production"
+    },
+    {
+        "name": "monitoring-server-01",
+        "status": "running",
+        "cpu": 35,
+        "memory": 52,
+        "region": "Frankfurt",
+        "environment": "production"
+    }
 ]
